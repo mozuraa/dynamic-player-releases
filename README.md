@@ -19,6 +19,7 @@ It's signed with Developer ID and notarized by Apple, so macOS only asks you to 
 ## What it does
 
 - **The island** — artwork, title, progress and the play, previous and next buttons, around the notch. Click, drag or flick the progress bar to jump anywhere in the song. On Macs without a notch, at the top center of the screen.
+- **Repeat, and the last thing you played** — a repeat button (off, all, one) when the app that's playing allows it, also in full screen. When something stops for good, the island keeps it, paused, until something else plays.
 - **Floating window** — detach it, then let go or flick it, and it moves to the nearest corner of the screen. Turn magnetism off to leave it anywhere. It remembers where you left it on each display.
 - **Sound output** — a button in the corner sends the sound to your AirPods, speakers or TV, and opens Sound settings for AirPlay.
 - **Full screen** — a big always-on view for your desk, with the effect across the whole screen. It keeps the display awake only while it's open, and by default only when your Mac is plugged in.
